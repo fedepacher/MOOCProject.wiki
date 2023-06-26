@@ -20,5 +20,5 @@ The recommendation is that the sum of labels, scope and description should not e
 
 ### Examples
 
-fix(#3340): fix a uncaught exception
+fix(#3340): fix a uncaught exception<br>
 feat(#3324)!: add new mode for sending events 
